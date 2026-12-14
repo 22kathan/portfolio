@@ -6,6 +6,13 @@ Welcome to my digital space. I'm a Data Scientist and AI Engineer focused on bui
 
 ## 🚀 Featured Projects
 
+### 🛡️ VAJRA-CORE (Smart India Hackathon 2026 — PS ID: 26149)
+**Integrated Secure Data Erasure & Advanced File Recovery Tool**
+*   Certified disk erasure (**NIST SP 800-88 Rev. 1**, **DoD 5220.22-M**, **Gutmann 35-Pass**) with SSD FTL defense, 4KB cluster slack wiping, and NTFS ADS purging.
+*   High-speed **32MB/128MB DMA RAM ring buffer** for structure-aware forensic carving (JPEG state-machine, SQLite page math, PDF xref) and self-validating cross-carve verification (`H(X) = 0.0000`).
+*   Immutable **SHA-256 Merkle blockchain** audit certificates compliant with **Section 65B IEA & Section 63 BSA**.
+*   Includes system architecture, working pipeline, and downloadable presentation deck (`./vajra-core/VAJRA-CORE_SIH2026_Presentation.pptx`).
+
 ### [🛡️ TruthShield](https://github.com/22kathan/TruthShield)
 **AI-Driven Media Verification System**
 *   Client-side GPU-accelerated deep learning using **TensorFlow.js** (WebGL backend).

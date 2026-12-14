@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>VAJRA-CORE (SIH 2026) | System Information &amp; Working — Kathan Gadhiya</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css?v=6">
+    <style>
+        .subpage-main {
+            width: 100%;
+            max-width: 1060px;
+            margin: 0 auto;
+            padding: 105px 24px 80px;
+        }
+        .subpage-hero {
+            margin-bottom: 42px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid var(--border);
+        }
+        .subpage-hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(2rem, 4.5vw, 3.2rem);
+            font-weight: 900;
+            letter-spacing: -1.5px;
+            margin: 12px 0 14px;
+            line-height: 1.12;
+        }
+        .subpage-hero p {
+            color: var(--text-muted);
+            font-size: 1.05rem;
+            max-width: 780px;
+            margin-bottom: 24px;
+        }
+        .subpage-section {
+            margin-bottom: 48px;
+            padding-bottom: 42px;
+            border-bottom: 1px solid var(--border);
+        }
+        .subpage-section:last-of-type {
+            border-bottom: none;
+        }
+        .subpage-h2 {
+            font-family: var(--font-display);
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+        .notice-strip {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: var(--font-mono);
+            font-size: 0.78rem;
+            color: var(--accent);
+            border: 1px solid rgba(0, 255, 204, 0.3);
+            background: rgba(0, 255, 204, 0.06);
+            padding: 6px 14px;
+            border-radius: 6px;
+            margin-bottom: 16px;
+        }
+        .img-card {
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 14px;
+        }
+        .img-card img {
+            width: 100%;
+            border-radius: 8px;
+            display: block;
+        }
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .impact-card {
+            padding: 18px;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            background: rgba(255, 255, 255, 0.02);
+        }
+        .impact-card h4 {
+            font-family: var(--font-display);
+            color: var(--accent);
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+        .impact-card p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <canvas id="bgCanvas"></canvas>
+
+    <header class="navbar scrolled" id="navbar">
+        <a href="../index.html#projects" class="navbar-brand"><span class="logo"><span class="accent-dot">⌘</span>kathan</span></a>
+        <nav class="navbar-links">
+            <a href="../index.html#projects" class="nav-link">← Back to Portfolio</a>
+            <a href="#working" class="nav-link">Working</a>
+            <a href="#architecture" class="nav-link">Architecture</a>
+            <a href="#validation" class="nav-link">Self-Validation</a>
+            <a href="#impact" class="nav-link">Impact</a>
+            <a href="VAJRA-CORE_SIH2026_Presentation.pptx" download class="nav-cta">📊 Download PPT ↓</a>
+        </nav>
+    </header>
+
+    <main class="subpage-main">
+        <section class="subpage-hero">
+            <div class="modal-meta-pills">
+                <span class="p-sih-badge">Smart India Hackathon 2026</span>
+                <span class="modal-meta-chip">PS ID: 26149</span>
+                <span class="modal-meta-chip">Category: Software</span>
+                <span class="modal-meta-chip">Blockchain &amp; Cybersecurity / Defense &amp; National Security</span>
+            </div>
+            <h1>VAJRA-CORE: <span class="highlight">Integrated Secure Data Erasure &amp; Forensic Recovery</span></h1>
+            <p>
+                A sovereign, tactical cyber-defense platform engineered to unite military-grade disk sanitization (NIST SP 800-88 Rev. 1, DoD 5220.22-M, Gutmann 35-Pass) with deep structure-aware forensic carving via a 128MB DMA RAM ring buffer — verified through a self-validating zero-residue loop and sealed onto a SHA-256 Merkle blockchain ledger for Section 65B &amp; Section 63 BSA courtroom admissibility.
+            </p>
+            <div class="notice-strip">
+                <span>ℹ️ System Information &amp; Architecture Showcase (Hardware / Kernel-level disk utility — no public browser live demo)</span>
+            </div>
+            <div class="hero-actions">
+                <a href="VAJRA-CORE_SIH2026_Presentation.pptx" download class="btn">📊 Download SIH 2026 PPTX</a>
+                <a href="../index.html#projects" class="btn btn-outline">← Return to Portfolio</a>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="problem">
+            <h2 class="subpage-h2">01 // <span class="highlight">Problem Statement</span> &amp; Core Objectives</h2>
+            <div class="info-banner-card">
+                <h4>Problem Statement Title (SIH 2026 — PS 26149)</h4>
+                <p>Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization.</p>
+            </div>
+            <div class="two-col-info">
+                <div class="info-box">
+                    <h4>Why Legacy Tools Fail</h4>
+                    <ul class="bullet-list">
+                        <li><strong>Classified Data Spillage:</strong> Decommissioned and recycled government/defense storage drives leak critical data due to superficial OS-level quick formatting.</li>
+                        <li><strong>Residual Sector Retention:</strong> Standard formatters only clear filesystem index pointers, leaving 100% of underlying raw bitstreams extractable on disk.</li>
+                        <li><strong>Cluster Slack Space Exploitation:</strong> Hidden filesystem slack space and NTFS Alternate Data Streams (ADS) harbor intact evidence bypassing traditional wiping.</li>
+                        <li><strong>Lack of Dual-Carve Validation:</strong> Legacy wiping utilities lack integrated forensic carving to mathematically verify true data non-recoverability on the same media.</li>
+                        <li><strong>Absence of Cryptographic Chain of Custody:</strong> Plaintext text logs fail Section 65B Indian Evidence Act court admissibility requirements.</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h4>Purpose → Outcome Matrix</h4>
+                    <div class="matrix-table">
+                        <div class="matrix-row matrix-head"><span>Purpose</span><span>Outcome</span></div>
+                        <div class="matrix-row"><span>Storage Sanitization</span><span>NIST SP 800-88 &amp; DoD zero-entropy hardware wipe</span></div>
+                        <div class="matrix-row"><span>Dual-Mode Carving</span><span>In-memory slicing proves data is 100% unrecoverable</span></div>
+                        <div class="matrix-row"><span>Slack &amp; ADS Purge</span><span>Complete eradication of hidden cluster residue</span></div>
+                        <div class="matrix-row"><span>Tamper-Proof Audit</span><span>Court-admissible Section 65B legal certificates</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="working">
+            <h2 class="subpage-h2">02 // How Our Solution <span class="highlight">Works</span></h2>
+            <div class="pipeline-strip">
+                <span>Target Discovery</span>
+                <span class="pipe-arrow">→</span>
+                <span>32MB DMA RAM Prefetch</span>
+                <span class="pipe-arrow">→</span>
+                <span>NIST/DoD Wipe &amp; RAM Carve</span>
+                <span class="pipe-arrow">→</span>
+                <span>Merkle Mining</span>
+                <span class="pipe-arrow">→</span>
+                <span>Court Certificate</span>
+            </div>
+            <div class="working-grid">
+                <div class="working-steps">
+                    <div class="work-step">
+                        <div class="work-step-num">01</div>
+                        <div>
+                            <h4>Hardware Target Discovery</h4>
+                            <p>Detects physical disks (<code>\\.\PhysicalDriveN</code>), USBs, NVMe/SSDs, and raw DD images while enforcing strict host boot partition (<code>C:\</code>) safety lockout protection.</p>
+                        </div>
+                    </div>
+                    <div class="work-step">
+                        <div class="work-step-num">02</div>
+                        <div>
+                            <h4>DMA In-Memory Processing</h4>
+                            <p>Streams raw physical sectors into a 128MB circular RAM ring buffer (32MB DMA prefetch) at hardware line rate, bypassing random disk-seek bottlenecks.</p>
+                        </div>
+                    </div>
+                    <div class="work-step">
+                        <div class="work-step-num">03</div>
+                        <div>
+                            <h4>Dual-Mode Sanitization &amp; Carving</h4>
+                            <p>Executes NIST SP 800-88 Rev. 1 (Clear/Purge), DoD 5220.22-M (3/7-Pass), or Gutmann (35-Pass) wipes with SSD wear-leveling, 4KB cluster slack, and NTFS ADS purging — or performs structure-aware deep carving for unallocated deleted artifacts.</p>
+                        </div>
+                    </div>
+                    <div class="work-step">
+                        <div class="work-step-num">04</div>
+                        <div>
+                            <h4>Real-Time Telemetry</h4>
+                            <p>Displays a live 500-cluster sector heatmap (Allocated / Wiping / Sterile), 16-byte Hex &amp; ASCII inspector, throughput monitor, and Shannon Entropy meter confirming <code>H(X) = 0.0000 bits/byte</code>.</p>
+                        </div>
+                    </div>
+                    <div class="work-step">
+                        <div class="work-step-num">05</div>
+                        <div>
+                            <h4>Cryptographic Minting</h4>
+                            <p>Computes pre/post-wipe SHA-256 drive hashes, mines an immutable SHA-256 Merkle blockchain entry, and generates a court-admissible Section 65B PDF certificate with a verifiable QR code.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="img-card">
+                    <img src="vajra_ui_screenshot.png" alt="VAJRA-CORE Drive Sanitizer Dashboard">
+                    <p class="visual-caption">VAJRA-CORE Drive Sanitizer — 100.0% sanitization progress, 0.0000 bits/byte Shannon Entropy, and 500/500 sterile cluster map.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="architecture">
+            <h2 class="subpage-h2">03 // 3-Layer System <span class="highlight">Architecture</span></h2>
+            <div class="img-card">
+                <img src="vajra_architecture_diagram.png" alt="VAJRA-CORE 3-Layer System Architecture">
+                <p class="visual-caption">Layer 1: Tactical Forensic Dashboard (FastAPI REST &amp; WebSockets) → Module 1 &amp; 2 Sanitizer, Module 3 Structure-Aware Carver, Module 4 Merkle Blockchain Audit → Layer 3: Direct Physical Sector I/O with Safety Interlocks.</p>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="validation">
+            <h2 class="subpage-h2">04 // Self-Validating Loop &amp; <span class="highlight">Benchmarks</span></h2>
+            <div class="img-card" style="margin-bottom: 24px;">
+                <img src="vajra_cross_verification_diagram.png" alt="VAJRA-CORE Self-Validating Loop">
+                <p class="visual-caption">Self-Validating Proof: Pre-Carve (98% confidence) → NIST Purge → Entropy Check H(X)=0.0000 → Cross-Carve (0 artifacts / 0 bytes recoverable) → Merkle Block &amp; Dynamic QR Certificate.</p>
+            </div>
+            <div class="matrix-table">
+                <div class="matrix-row matrix-head"><span>Evaluation Factor</span><span>Legacy Tools vs. VAJRA-CORE</span></div>
+                <div class="matrix-row"><span>Scan Architecture</span><span>Slow Random Disk Seeks → <strong>32MB DMA RAM Prefetch</strong></span></div>
+                <div class="matrix-row"><span>Dual-Carve Validation</span><span>None (Blind Erase) → <strong>In-Memory Deep Carver</strong></span></div>
+                <div class="matrix-row"><span>Cluster Slack Wiping</span><span>Unsupported → <strong>Eradicates 4KB Slack &amp; NTFS ADS</strong></span></div>
+                <div class="matrix-row"><span>Deleted File Filtering</span><span>Shows All/Nothing → <strong>Live vs Deleted Tree Diffing</strong></span></div>
+                <div class="matrix-row"><span>Blockchain Chain Audit</span><span>Plaintext Text Logs → <strong>SHA-256 Merkle Ledger</strong></span></div>
+                <div class="matrix-row"><span>Legal Certification</span><span>None → <strong>Section 65B &amp; Sec 63 BSA Legal PDF + QR</strong></span></div>
+                <div class="matrix-row"><span>Operator Interface</span><span>Outdated CLI / BIOS → <strong>Modern Glassmorphism Tactical UI</strong></span></div>
+            </div>
+        </section>
+
+        <section class="subpage-section" id="impact">
+            <h2 class="subpage-h2">05 // Future Scope &amp; <span class="highlight">Defense Impact</span></h2>
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <h4>Hardware Dongle Appliance</h4>
+                    <p>Embedding VAJRA-CORE onto a portable FPGA / Raspberry Pi appliance for air-gapped field deployment.</p>
+                </div>
+                <div class="impact-card">
+                    <h4>AI-Driven Heuristics</h4>
+                    <p>Neural network models for predictive carving of heavily fragmented and encrypted residual cluster data.</p>
+                </div>
+                <div class="impact-card">
+                    <h4>Inter-Agency Federation</h4>
+                    <p>Cross-verifying sanitization certificates across service defense and intelligence branches.</p>
+                </div>
+                <div class="impact-card">
+                    <h4>Sovereign Defense Cloud</h4>
+                    <p>Automated air-gapped evidence sync with national forensic repositories (CBI, NIA, NTRO).</p>
+                </div>
+                <div class="impact-card">
+                    <h4>E-Waste Reduction</h4>
+                    <p>Safe redeployment of decommissioned enterprise storage media without destructive physical shredding.</p>
+                </div>
+            </div>
+            <div class="img-card">
+                <img src="vajra_certificate_mockup.png" alt="Section 65B Certificate of Secure Data Sanitization">
+                <p class="visual-caption">Court-admissible Certificate of Secure Data Sanitization issued under Section 65B IEA &amp; Section 63 BSA (2023) with verifiable Merkle Root QR code.</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <p>&copy; 2026 Kathan Gadhiya &bull; SIH 2026.</p>
+        </footer>
+    </main>
+
+    <script src="../script.js?v=6"></script>
+</body>
+</html>

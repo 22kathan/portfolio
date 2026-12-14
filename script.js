@@ -184,4 +184,170 @@ document.addEventListener('DOMContentLoaded', () => {
             card.style.setProperty('--rotate-y','0deg');
         });
     });
+
+    // ══════════════════════════════════════
+    // VAJRA-CORE SIH 2026 MODAL & PPT DECK
+    // ══════════════════════════════════════
+    const vajraModal = document.getElementById('vajraModal');
+    const closeVajraBtn = document.getElementById('closeVajraModal');
+    const vajraTabButtons = document.querySelectorAll('[data-vajra-tab]');
+    const vajraTabPanels = document.querySelectorAll('.modal-tab-panel');
+    const openVajraTriggers = document.querySelectorAll('[data-open-vajra]');
+
+    const activateVajraTab = (tabName) => {
+        vajraTabButtons.forEach(b => b.classList.toggle('active', b.getAttribute('data-vajra-tab') === tabName));
+        vajraTabPanels.forEach(p => p.classList.toggle('active', p.id === `vajra-panel-${tabName}`));
+    };
+
+    const openVajraModal = (initialTab = 'working') => {
+        if (!vajraModal) return;
+        activateVajraTab(initialTab);
+        vajraModal.classList.add('open');
+        vajraModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+    };
+
+    const closeVajraModal = () => {
+        if (!vajraModal) return;
+        vajraModal.classList.remove('open');
+        vajraModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+    };
+
+    openVajraTriggers.forEach(trigger => {
+        trigger.addEventListener('click', () => {
+            openVajraModal(trigger.getAttribute('data-open-vajra') || 'working');
+        });
+    });
+
+    if (closeVajraBtn) closeVajraBtn.addEventListener('click', closeVajraModal);
+
+    if (vajraModal) {
+        vajraModal.addEventListener('click', (e) => {
+            if (e.target === vajraModal) closeVajraModal();
+        });
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && vajraModal && vajraModal.classList.contains('open')) {
+            closeVajraModal();
+        }
+    });
+
+    vajraTabButtons.forEach(tabBtn => {
+        tabBtn.addEventListener('click', () => {
+            activateVajraTab(tabBtn.getAttribute('data-vajra-tab'));
+        });
+    });
+
+    // Interactive 6-Slide PPT Viewer
+    const pptSlides = [
+        {
+            tag: 'Slide 1 • Smart India Hackathon 2026',
+            title: 'VAJRA-CORE — Problem Statement Overview',
+            points: [
+                '<strong>Problem Statement ID:</strong> 26149 (Software)',
+                '<strong>Title:</strong> Design and Development of an Integrated Secure Data Erasure and Advanced File Recovery Tool for Digital Forensics and Data Sanitization',
+                '<strong>Theme:</strong> Blockchain & Cybersecurity / Defense & National Security'
+            ],
+            image: 'vajra-core/vajra_dashboard_mockup.png',
+            alt: 'VAJRA-CORE Tactical Dashboard Overview'
+        },
+        {
+            tag: 'Slide 2 • Problem Statement',
+            title: 'Critical Forensic & Sanitization Gaps',
+            points: [
+                '<strong>Classified Data Spillage:</strong> Decommissioned government/defense drives leak data after superficial OS-level quick formatting.',
+                '<strong>Residual Sector Retention:</strong> Standard formatters clear index pointers, leaving 100% of raw bitstreams extractable.',
+                '<strong>Cluster Slack & NTFS ADS:</strong> Hidden slack space and Alternate Data Streams harbor intact evidence bypassing traditional wiping.',
+                '<strong>No Dual-Carve Validation:</strong> Legacy wipers lack integrated carving to prove non-recoverability on the same media.',
+                '<strong>Court Admissibility Gap:</strong> Plaintext text logs fail Section 65B Indian Evidence Act standards.'
+            ],
+            image: null
+        },
+        {
+            tag: 'Slide 3 • Proposed Solution & Architecture',
+            title: '3-Layer Defense Architecture',
+            points: [
+                '<strong>Multi-Threaded DMA Pipeline:</strong> Streams physical sectors into a 128MB RAM ring buffer at hardware line rate.',
+                '<strong>Standards-Compliant Sanitizer:</strong> NIST SP 800-88 Rev. 1 (Clear/Purge), DoD 5220.22-M (3/7-Pass), and Gutmann (35-Pass).',
+                '<strong>Deleted-Only Residual Carving:</strong> Live file tree diffing isolates unallocated deleted artifacts (JPEG state-machine, SQLite page math, PDF xref).',
+                '<strong>Cryptographic Merkle Blockchain:</strong> Mines tamper-evident SHA-256 blocks for Section 65B court certification.'
+            ],
+            image: 'vajra-core/vajra_architecture_diagram.png',
+            alt: 'VAJRA-CORE System Architecture Diagram'
+        },
+        {
+            tag: 'Slide 4 • How Our Solution Works',
+            title: '5-Stage End-to-End Execution Flow',
+            points: [
+                '<strong>1. Hardware Target Discovery:</strong> Detects physical disks, USBs, and raw images while locking out host boot partition C:\\.',
+                '<strong>2. DMA In-Memory Processing:</strong> Streams raw sectors into a 128MB circular RAM ring buffer (32MB prefetch).',
+                '<strong>3. Dual-Mode Sanitization & Carving:</strong> Wipes via NIST SP 800-88 or performs structure-aware deep carving.',
+                '<strong>4. Real-Time Telemetry:</strong> Live 500-cluster heatmap, 16-byte hex inspector, and Shannon entropy meter.',
+                '<strong>5. Cryptographic Minting:</strong> Computes post-wipe SHA-256 hashes and mints a Section 65B blockchain certificate.'
+            ],
+            image: 'vajra-core/vajra_ui_screenshot.png',
+            alt: 'VAJRA-CORE Live Drive Sanitizer Interface'
+        },
+        {
+            tag: 'Slide 5 • Performance Benchmarks & Comparison',
+            title: 'The Self-Validating Zero-Residue Loop',
+            points: [
+                '<strong>1. Pre-Carve → 2. NIST Purge → 3. Entropy H(X)=0.0000 → 4. Cross-Carve (0 bytes found) → 5. Merkle Block.</strong>',
+                '<strong>Speed:</strong> 32MB DMA RAM Prefetch vs slow random disk seeks in legacy tools.',
+                '<strong>Validation:</strong> Attacks its own wipe with its own military carver to prove zero residual bytes.',
+                '<strong>Coverage:</strong> Eradicates 4KB cluster slack and NTFS ADS streams while filtering live vs deleted files.'
+            ],
+            image: 'vajra-core/vajra_cross_verification_diagram.png',
+            alt: 'VAJRA-CORE Self-Validating Loop'
+        },
+        {
+            tag: 'Slide 6 • Future Scope & Defense Impact',
+            title: 'National Security & Field Deployment Roadmap',
+            points: [
+                '<strong>Hardware Dongle Appliance:</strong> Portable FPGA / Raspberry Pi appliance for air-gapped field deployment.',
+                '<strong>AI-Driven Heuristic Analysis:</strong> Neural models for predictive carving of fragmented/encrypted residual clusters.',
+                '<strong>Inter-Agency Blockchain Federation:</strong> Cross-verifying sanitization certificates across defense & intelligence.',
+                '<strong>Sovereign Defense Cloud:</strong> Automated sync with national forensic repositories (CBI, NIA, NTRO).',
+                '<strong>E-Waste Reduction:</strong> Safe redeployment of enterprise storage media without physical shredding.'
+            ],
+            image: 'vajra-core/vajra_certificate_mockup.png',
+            alt: 'Section 65B Court-Admissible Sanitization Certificate'
+        }
+    ];
+
+    const pptStage = document.getElementById('pptStage');
+    const pptCounter = document.getElementById('pptSlideCounter');
+    const pptPrevBtn = document.getElementById('pptPrevBtn');
+    const pptNextBtn = document.getElementById('pptNextBtn');
+    let currentSlideIdx = 0;
+
+    const renderSlide = (idx) => {
+        if (!pptStage || !pptCounter) return;
+        currentSlideIdx = Math.max(0, Math.min(idx, pptSlides.length - 1));
+        const slide = pptSlides[currentSlideIdx];
+        const pointsHtml = slide.points.map(pt => `<li>${pt}</li>`).join('');
+        const mediaHtml = slide.image
+            ? `<div class="ppt-slide-media"><img src="${slide.image}" alt="${slide.alt || slide.title}"></div>`
+            : '';
+
+        pptStage.innerHTML = `
+            <div class="ppt-slide-card ${slide.image ? '' : 'single-col'}">
+                <div>
+                    <div class="ppt-slide-tag">${slide.tag}</div>
+                    <h3 class="ppt-slide-title">${slide.title}</h3>
+                    <ul class="ppt-slide-points">${pointsHtml}</ul>
+                </div>
+                ${mediaHtml}
+            </div>
+        `;
+        pptCounter.textContent = `Slide ${currentSlideIdx + 1} / ${pptSlides.length}`;
+        if (pptPrevBtn) pptPrevBtn.disabled = currentSlideIdx === 0;
+        if (pptNextBtn) pptNextBtn.disabled = currentSlideIdx === pptSlides.length - 1;
+    };
+
+    if (pptPrevBtn) pptPrevBtn.addEventListener('click', () => renderSlide(currentSlideIdx - 1));
+    if (pptNextBtn) pptNextBtn.addEventListener('click', () => renderSlide(currentSlideIdx + 1));
+    renderSlide(0);
 });
